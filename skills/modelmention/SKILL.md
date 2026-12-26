@@ -36,8 +36,8 @@ ModelMention (https://modelmention.io) measures whether ChatGPT, Gemini, and Per
 
 ## Auth
 
-- **Free tools (no key required, 30 calls/day per IP):** `check_ai_crawlers`, `grade_geo_page`, `check_ai_schema`, `generate_llms_txt`.
-- **Account tools:** Create an API key at https://modelmention.io/dashboard/settings#mcp-api and pass it as `Authorization: Bearer mm_live_...`.
+- **Free tools (no key required):** `check_ai_crawlers`, `grade_geo_page`, `check_ai_schema`, `generate_llms_txt` (30 calls/day per IP), plus `run_visibility_audit` (3 free audits/day per IP) and `get_audit_report`.
+- **Account tools:** Create an API key at https://modelmention.io/dashboard/settings#mcp-api and pass it as `Authorization: Bearer mm_live_...` to unlock full cited URLs, higher audit limits, and `list_projects` / `get_project_visibility`.
 
 ## Tools
 
@@ -47,7 +47,7 @@ ModelMention (https://modelmention.io) measures whether ChatGPT, Gemini, and Per
 | `grade_geo_page` | Grade any URL 0–100 on GEO retrieval readiness (headings, lists/tables, canonical, meta description, schema, depth, indexability) with actionable fixes. | Free |
 | `check_ai_schema` | Inspect JSON-LD structured data for AI entity signals (`Organization`, `SoftwareApplication`, `Product`, `FAQPage`, `sameAs`) and syntax errors. | Free |
 | `generate_llms_txt` | Crawl a site and `/sitemap.xml` to generate a ready-to-save `/llms.txt` file. | Free |
-| `run_visibility_audit` | Start a live multi-model AI visibility audit (ChatGPT, Gemini, Perplexity) for a brand vs competitors. Returns `audit_uuid`. | API key |
-| `get_audit_report` | Poll or fetch a completed audit's visibility %, competitor scores, and top cited third-party domains/URLs. | API key |
+| `run_visibility_audit` | Start a live multi-model AI visibility audit (ChatGPT, Gemini, Perplexity) for a brand vs competitors. Returns `audit_uuid`. | Free (3/day) |
+| `get_audit_report` | Poll or fetch a completed audit's visibility %, competitor scores, and top cited third-party domains (plus full cited URLs with an API key). | Free |
 | `list_projects` | List your tracked ModelMention projects and brands. | API key |
 | `get_project_visibility` | Fetch visibility %, share of voice, sentiment, top cited domains, and recommendations for a tracked project. | API key |
