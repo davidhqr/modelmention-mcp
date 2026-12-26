@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.davidhqr/modelmention",
+  "title": "ModelMention",
+  "description": "AI search visibility (GEO) audits, crawler/schema/llms.txt checks, and citation gap analytics.",
+  "websiteUrl": "https://modelmention.io",
+  "repository": {
+    "url": "https://github.com/davidhqr/modelmention-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://modelmention.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional for free diagnostic tools. Required for audit & project tools: Bearer mm_live_... (create at https://modelmention.io/dashboard/settings#mcp-api)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
